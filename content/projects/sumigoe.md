@@ -2,7 +2,6 @@
 title: Sumigoe
 date: 2026-10-01
 summary: A companion app for voice therapy, with real-time pitch and resonance visualization. Runs cross-platform.
-status: Active
 tech:
   - Voice ML
   - Rust

@@ -2,7 +2,6 @@
 title: AI-generated image detection
 date: 2024-01-01
 summary: An EfficieintNet-based vision model for detecting AI-generated images.
-status: Completed
 tech:
   - Computer Vision
   - Pytorch

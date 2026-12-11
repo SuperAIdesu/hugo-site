@@ -2,7 +2,6 @@
 title: Automating Multilingual Medical Coding
 date: 2023-11-01
 summary: An exploration into multilingual medical coding using language models, collaborating with NYU and Medidata Solutions.
-status: Completed
 tech:
   - Pytorch
   - Language modeling
